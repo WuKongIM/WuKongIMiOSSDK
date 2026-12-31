@@ -12,7 +12,7 @@
     ".travis.yml"
   ],
   "rules": [
-    "Install `pod 'WuKongIMSDK', '1.1.1'` (`#import <WuKongIMSDK/WuKongIMSDK.h>`) for full iOS chat apps with local SQLite conversations, unread counts, and offline sync. For lightweight Swift async messaging or AI streaming, use `WuKongEasySDK-iOS` (`/wukongim/wukongeasysdk-ios`).",
+    "Install `pod 'WuKongIMSDK', '1.1.1'` for full Objective-C iOS chat (local SQLite, conversations, offline sync). For lightweight Swift async or AI streaming, use `WuKongEasySDK-iOS` (`/wukongim/wukongeasysdk-ios`).",
     "`[WKSDK shared]` is a process-wide singleton; configure `WKOptions` + `WKConnectInfo`, register `connectionManager` and `chatManager` delegates before calling `connect`, and wait for `WKConnected` before sending messages.",
     "Keep all WuKongIM HTTP API (`:5001`) calls (`/user/token`, `/route`, `/channel*`, `/message/*`, `/conversation/*`) strictly inside a trusted backend (BFF); iOS apps connect only to Gateway TCP (`:5100`).",
     "Preserve 63-bit Snowflake message IDs (`message_idstr`) as strings when exchanging sync, conversation, or webhook payloads with your backend.",
