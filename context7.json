@@ -1,0 +1,21 @@
+{
+  "$schema": "https://context7.com/schema/context7.json",
+  "url": "https://context7.com/wukongim/wukongimiossdk",
+  "public_key": "pk_L60ILCRx8vAUTqc0JZ1aw",
+  "projectTitle": "WuKongIM iOS SDK (WuKongIMSDK)",
+  "description": "Official WuKongIM v3 full-featured Objective-C iOS SDK (`WuKongIMSDK`) for chat apps with local SQLite persistence, conversations, unread counts, and offline sync.",
+  "excludeFolders": [
+    ".github",
+    "_Pods.xcodeproj"
+  ],
+  "excludeFiles": [
+    ".travis.yml"
+  ],
+  "rules": [
+    "Install `pod 'WuKongIMSDK', '1.1.1'` (`#import <WuKongIMSDK/WuKongIMSDK.h>`) for full iOS chat apps with local SQLite conversations, unread counts, and offline sync. For lightweight Swift async messaging or AI streaming, use `WuKongEasySDK-iOS` (`/wukongim/wukongeasysdk-ios`).",
+    "`[WKSDK shared]` is a process-wide singleton; configure `WKOptions` + `WKConnectInfo`, register `connectionManager` and `chatManager` delegates before calling `connect`, and wait for `WKConnected` before sending messages.",
+    "Keep all WuKongIM HTTP API (`:5001`) calls (`/user/token`, `/route`, `/channel*`, `/message/*`, `/conversation/*`) strictly inside a trusted backend (BFF); iOS apps connect only to Gateway TCP (`:5100`).",
+    "Preserve 63-bit Snowflake message IDs (`message_idstr`) as strings when exchanging sync, conversation, or webhook payloads with your backend.",
+    "Refer to `/wukongim/wukongim` (`https://docs.githubim.com/llms.txt`) for WuKongIM v3 server setup (`wukongim dev`, 256-slot single-node cluster) and official iOS SDK docs (`https://docs.githubim.com/en/sdk/ios/quickstart`)."
+  ]
+}
